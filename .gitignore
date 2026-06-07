@@ -1,0 +1,8 @@
+# mdBook build output
+book/
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

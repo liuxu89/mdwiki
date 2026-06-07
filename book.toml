@@ -1,0 +1,14 @@
+[book]
+authors = ["liuxu89"]
+language = "zh-CN"
+src = "src"
+title = "mdwiki"
+description = "A personal blog built with mdBook."
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+git-repository-url = "https://github.com/liuxu89/mdwiki"
+git-repository-icon = "fab-github"
+edit-url-template = "https://github.com/liuxu89/mdwiki/edit/main/{path}"
+site-url = "/mdwiki/"
